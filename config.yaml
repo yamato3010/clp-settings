@@ -2,6 +2,6 @@ version: "1"
 theme: dark
 columns: 4
 git:
-    remote: ""
+    remote: git@github.com:yamato3010/clp-settings.git
     auto_push: false
     branch: main
