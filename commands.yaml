@@ -58,3 +58,13 @@ commands:
       capture_output: false
       created_at: 2026-04-09T22:08:45.622317+09:00
       updated_at: 2026-04-09T22:08:45.622317+09:00
+    - id: 80f470a2-2a01-4cda-8f24-960485252fd8
+      name: ncdu
+      command: ncdu
+      args: []
+      description: ディスク容量の割合を確認します。
+      category_id: tool
+      icon: "\U0001F4BE"
+      capture_output: false
+      created_at: 2026-04-09T23:40:52.389925+09:00
+      updated_at: 2026-04-09T23:41:02.531218+09:00
