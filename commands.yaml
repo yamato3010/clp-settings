@@ -1,0 +1,40 @@
+categories:
+    - id: tool
+      name: ツール
+      icon: "\U0001F528"
+      color: ""
+    - id: cmd
+      name: コマンド
+      icon: ⚙️
+      color: ""
+commands:
+    - id: 550e8400-e29b-41d4-a716-446655440000
+      name: Neovim
+      command: nvim
+      args: []
+      description: 高機能テキストエディタ
+      category_id: ""
+      icon: "\U0001F58A️"
+      capture_output: false
+      created_at: 2024-01-01T00:00:00Z
+      updated_at: 2024-01-01T00:00:00Z
+    - id: 550e8400-e29b-41d4-a716-446655440001
+      name: lazygit
+      command: lazygit
+      args: []
+      description: TUI git クライアント
+      category_id: ""
+      icon: "\U0001F33F"
+      capture_output: false
+      created_at: 2024-01-01T00:00:00Z
+      updated_at: 2024-01-01T00:00:00Z
+    - id: 550e8400-e29b-41d4-a716-446655440002
+      name: lazydocker
+      command: lazydocker
+      args: []
+      description: TUI docker 管理ツール
+      category_id: ""
+      icon: "\U0001F433"
+      capture_output: false
+      created_at: 2024-01-01T00:00:00Z
+      updated_at: 2024-01-01T00:00:00Z

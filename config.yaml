@@ -1,0 +1,7 @@
+version: "1"
+theme: dark
+columns: 4
+git:
+    remote: ""
+    auto_push: false
+    branch: main
